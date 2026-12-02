@@ -1,5 +1,5 @@
 # Check links on the 5th day of the month.
-# 5th as the first letter of this repo is the 5th letter in the alphabet.
+# 5th as the first letter of the game name (EverythingToPiecesShooter) is the 5th letter in the alphabet.
 on:
   push:
   pull_request:
