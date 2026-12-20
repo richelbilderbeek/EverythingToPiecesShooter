@@ -7,7 +7,3 @@ A simple top-down 2D shooter, written in C++.
 ## Screenshots
 
 ![All sprites](pics/GameEverythingToPiecesShooterAllSprites.png)
-
-## Links
-
-- [Source code](https://github.com/richelbilderbeek/EverythingToPiecesShooter)
