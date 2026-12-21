@@ -69,6 +69,20 @@ private slots:
     QVERIFY(w.isVisible());
   }
 
+  void player_walks_while_arrow_keys_are_held()
+  {
+    QtEverythingToPiecesShooterGameWidget w;
+    w.show();
+    QVERIFY(QTest::qWaitForWindowExposed(&w));
+    for (const auto key: { Qt::Key_Up, Qt::Key_Right, Qt::Key_Down, Qt::Key_Left })
+    {
+      QTest::keyPress(&w, key);
+      QTest::qWait(100);
+      QTest::keyRelease(&w, key);
+    }
+    QVERIFY(w.isVisible());
+  }
+
   void game_runs_for_a_while()
   {
     QtEverythingToPiecesShooterGameWidget w;
